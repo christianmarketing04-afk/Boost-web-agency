@@ -31,7 +31,7 @@
     {
       "technologies": "HTML, CSS, JavaScript",
       "name": "Coin Cadeau",
-      "order": 3,
+      "order": 6,
       "url": "https://coincadeau.netlify.app/#/",
       "visible": true,
       "objective": "Permettre aux clients de trouver facilement le cadeau parfait et de commander en ligne.",
@@ -66,6 +66,20 @@
       "result": "Une plateforme web moderne et structurée qui améliore la présentation du CSRT, facilite la découverte de ses services et offre aux visiteurs un moyen plus simple d'interagir avec le centre.",
       "category": "Site vitrine et e-commerce (Sports & Loisirs).",
       "problem": "Les informations sur les activités, les événements et les articles sportifs étaient principalement partagées à travers WhatsApp. Les visiteurs ne disposaient pas d'une plateforme centralisée pour consulter facilement les différentes offres du centre."
+    },
+    {
+      "technologies": "HTML , CSS , JavaScript",
+      "name": "Caribbean Pet Services",
+      "order": 3,
+      "url": "https://caribbean-pet-services.caribbeanpetservices.workers.dev",
+      "visible": true,
+      "objective": "Améliorer la présence en ligne de l'entreprise et faciliter l'accès à ses services.",
+      "solution": "Développement d'un site responsive avec boutique, commandes WhatsApp et espace d'administration personnalisé.",
+      "image": "assets/images/uploads/1000212147.jpg",
+      "description": "Création d'un site web moderne pour présenter les services et produits de Caribbean Pet Services.",
+      "result": "Un site web professionnel, accessible sur tous les appareils et facile à gérer.",
+      "category": "Site web professionnel / Services animaliers",
+      "problem": "Absence d'une plateforme web professionnelle pour présenter l'entreprise."
     }
   ]
 }
